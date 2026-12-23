@@ -1,0 +1,6 @@
+{
+  "name": "TripWise",
+  "description": "A smart 2-day Trip Planner Agent that checks transport, hotels, attractions, and total expenses against your travel budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

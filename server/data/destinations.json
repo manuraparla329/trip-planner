@@ -1,0 +1,914 @@
+[
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "region": "North India",
+    "tagline": "Sandstone palaces, bazaars, and hilltop forts built for a crisp weekend.",
+    "summary": "Explore the Pink City's UNESCO heritage core over two relaxed days—from Hawa Mahal at sunrise to Amber Fort and old-city street food.",
+    "image": "/src/assets/images/dest_jaipur_1798014913393.jpg",
+    "defaultOrigin": "New Delhi",
+    "bestSeason": "Oct – Mar",
+    "dailyFoodBudget": 750,
+    "budgetFoodPerDay": 450,
+    "localCommuteTwoDays": 500,
+    "transportOptions": [
+      {
+        "id": "jai-bus",
+        "mode": "Bus",
+        "provider": "RSRTC Express Sleeper",
+        "route": "Round trip via NH-48",
+        "duration": "5h 30m each way",
+        "roundTripCost": 1100,
+        "departureNote": "Overnight & early morning departures",
+        "comfort": "Budget"
+      },
+      {
+        "id": "jai-train",
+        "mode": "Train",
+        "provider": "Shatabdi / Intercity Express",
+        "route": "Round trip Chair Car",
+        "duration": "4h 40m each way",
+        "roundTripCost": 1850,
+        "departureNote": "Direct morning departure, 06:05 AM",
+        "comfort": "Standard"
+      },
+      {
+        "id": "jai-flight",
+        "mode": "Flight",
+        "provider": "IndiGo Economy Saver",
+        "route": "Direct round trip",
+        "duration": "1h 05m each way",
+        "roundTripCost": 5400,
+        "departureNote": "Morning outbound, evening return",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "jai-h1",
+        "name": "Moustache Old City Hostel",
+        "neighborhood": "MI Road",
+        "type": "Hostel",
+        "rating": 4.4,
+        "pricePerNight": 850,
+        "amenities": ["Wi-Fi", "Rooftop terrace", "Locker", "Breakfast tea"],
+        "distanceToCenter": "1.2 km to Bapu Bazaar"
+      },
+      {
+        "id": "jai-h2",
+        "name": "Kesar Heritage Guesthouse",
+        "neighborhood": "Bani Park",
+        "type": "Guesthouse",
+        "rating": 4.5,
+        "pricePerNight": 1650,
+        "amenities": ["AC private room", "Courtyard", "Wi-Fi", "Early check-in"],
+        "distanceToCenter": "2.4 km to Hawa Mahal"
+      },
+      {
+        "id": "jai-h3",
+        "name": "Dera Haveli Boutique Stay",
+        "neighborhood": "Civil Lines",
+        "type": "Heritage Stay",
+        "rating": 4.7,
+        "pricePerNight": 3400,
+        "amenities": ["Breakfast included", "Pool", "Heritage courtyard", "Wi-Fi"],
+        "distanceToCenter": "3.0 km to City Palace"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "jai-a1",
+        "name": "Hawa Mahal & Sireh Deori Bazaar",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "09:30 AM – 11:15 AM",
+        "duration": "1h 45m",
+        "entryFee": 50,
+        "description": "Iconic five-story pink sandstone facade overlooking the bustling morning bazaar lanes.",
+        "transitTip": "Walkable from MI Road or ₹60 e-rickshaw.",
+        "image": "/src/assets/images/dest_jaipur_1798014913393.jpg"
+      },
+      {
+        "id": "jai-a2",
+        "name": "City Palace & Jantar Mantar",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "11:45 AM – 02:00 PM",
+        "duration": "2h 15m",
+        "entryFee": 250,
+        "description": "Royal courtyards, the painted Peacock Gate, and the world's largest stone sundial.",
+        "transitTip": "5-minute walk west from Hawa Mahal.",
+        "image": "/src/assets/images/place_city_palace_jaipur_1798015296812.jpg"
+      },
+      {
+        "id": "jai-a3",
+        "name": "Nahargarh Fort Sunset Point",
+        "category": "Viewpoint",
+        "day": 1,
+        "timeSlot": "04:30 PM – 06:30 PM",
+        "duration": "2h",
+        "entryFee": 50,
+        "description": "Sweeping Aravalli hilltop panorama of the glowing Pink City at dusk.",
+        "transitTip": "Shared auto or app cab up the winding ghat road.",
+        "image": "/src/assets/images/dest_udaipur_1798014912504.jpg"
+      },
+      {
+        "id": "jai-a4",
+        "name": "Amber Fort & Maota Lake",
+        "category": "Heritage",
+        "day": 2,
+        "timeSlot": "08:30 AM – 11:30 AM",
+        "duration": "3h",
+        "entryFee": 100,
+        "description": "Hilltop Rajput fortress known for Sheesh Mahal mirror work and grand ramparts.",
+        "transitTip": "City bus AC-1 or shared cab from Badi Chaupar.",
+        "image": "/src/assets/images/place_amber_fort_1798015297673.jpg"
+      },
+      {
+        "id": "jai-a5",
+        "name": "Jal Mahal Promenade",
+        "category": "Culture",
+        "day": 2,
+        "timeSlot": "12:15 PM – 01:15 PM",
+        "duration": "1h",
+        "entryFee": 0,
+        "description": "Free lakeside walkway overlooking the palace floating in Man Sagar Lake.",
+        "transitTip": "Right along the return road from Amber Fort.",
+        "image": "/src/assets/images/place_jal_mahal_1798015300986.jpg"
+      },
+      {
+        "id": "jai-a6",
+        "name": "Bapu Bazaar & Masala Chowk",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "03:00 PM – 05:00 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Pick up block-printed textiles and sample kachori, lassi, and dal baati.",
+        "transitTip": "Central market near Sanganeri Gate.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  },
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "region": "North India",
+    "tagline": "Emerald Ganga mornings, Himalayan suspension bridges, and quiet riverside cafes.",
+    "summary": "Our most budget-friendly two-day escape combining sunrise river walks, temple towns, waterfalls, and calm mountain views.",
+    "image": "/src/assets/images/dest_rishikesh_1798014911883.jpg",
+    "defaultOrigin": "New Delhi",
+    "bestSeason": "Sep – Apr",
+    "dailyFoodBudget": 600,
+    "budgetFoodPerDay": 350,
+    "localCommuteTwoDays": 350,
+    "transportOptions": [
+      {
+        "id": "ris-bus",
+        "mode": "Bus",
+        "provider": "UTC Ordinary / Semi-Deluxe",
+        "route": "Round trip via Haridwar",
+        "duration": "6h each way",
+        "roundTripCost": 850,
+        "departureNote": "Frequent departures from ISBT",
+        "comfort": "Budget"
+      },
+      {
+        "id": "ris-train",
+        "mode": "Train",
+        "provider": "Jan Shatabdi Express",
+        "route": "Round trip to Haridwar + local bus",
+        "duration": "5h 15m each way",
+        "roundTripCost": 1300,
+        "departureNote": "Smooth morning rail route",
+        "comfort": "Standard"
+      },
+      {
+        "id": "ris-cab",
+        "mode": "Cab Share",
+        "provider": "Volvo AC Coach",
+        "route": "Direct round trip to Tapovan",
+        "duration": "5h 30m each way",
+        "roundTripCost": 2100,
+        "departureNote": "Reclining seats & water bottle",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "ris-h1",
+        "name": "Zostel Tapovan Dorm",
+        "neighborhood": "Tapovan",
+        "type": "Hostel",
+        "rating": 4.6,
+        "pricePerNight": 650,
+        "amenities": ["River-view deck", "Wi-Fi", "Common kitchen", "Lockers"],
+        "distanceToCenter": "0.8 km to Lakshman Jhula"
+      },
+      {
+        "id": "ris-h2",
+        "name": "Ganga Kinare Homestay",
+        "neighborhood": "Ram Jhula",
+        "type": "Guesthouse",
+        "rating": 4.5,
+        "pricePerNight": 1450,
+        "amenities": ["Private room", "Hot water", "Balcony", "Wi-Fi"],
+        "distanceToCenter": "0.4 km to Ram Jhula"
+      },
+      {
+        "id": "ris-h3",
+        "name": "Aloha River Retreat",
+        "neighborhood": "Upper Tapovan",
+        "type": "Boutique Hotel",
+        "rating": 4.8,
+        "pricePerNight": 3200,
+        "amenities": ["Breakfast included", "Mountain view", "Garden", "AC room"],
+        "distanceToCenter": "1.5 km to Ganga Ghat"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "ris-a1",
+        "name": "Ram Jhula & Swarg Ashram Walk",
+        "category": "Culture",
+        "day": 1,
+        "timeSlot": "09:30 AM – 11:30 AM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Cross the classic pedestrian bridge and explore peaceful riverside ashrams.",
+        "transitTip": "Easily explored on foot.",
+        "image": "/src/assets/images/dest_rishikesh_1798014911883.jpg"
+      },
+      {
+        "id": "ris-a2",
+        "name": "Beatles Ashram (Chaurasi Kutia)",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "01:30 PM – 03:30 PM",
+        "duration": "2h",
+        "entryFee": 150,
+        "description": "Forest meditation domes decorated with vibrant murals and quiet courtyards.",
+        "transitTip": "15-minute walk south from Ram Jhula.",
+        "image": "/src/assets/images/dest_ooty_1798014913417.jpg"
+      },
+      {
+        "id": "ris-a3",
+        "name": "Triveni Ghat Evening Aarti",
+        "category": "Culture",
+        "day": 1,
+        "timeSlot": "05:30 PM – 07:00 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "Lanterns, chanting, and sunset reflections along the main river steps.",
+        "transitTip": "Shared Vikram auto for ₹20 per ride.",
+        "image": "/src/assets/images/place_triveni_aarti_1798015299759.jpg"
+      },
+      {
+        "id": "ris-a4",
+        "name": "Neer Garh Waterfall Trail",
+        "category": "Nature",
+        "day": 2,
+        "timeSlot": "08:00 AM – 10:30 AM",
+        "duration": "2h 30m",
+        "entryFee": 50,
+        "description": "Short scenic forest climb leading to two tiered freshwater pools.",
+        "transitTip": "10-minute ride from Tapovan trailhead.",
+        "image": "/src/assets/images/dest_ooty_1798014913417.jpg"
+      },
+      {
+        "id": "ris-a5",
+        "name": "Kunjapuri / River Beach Sit-Out",
+        "category": "Viewpoint",
+        "day": 2,
+        "timeSlot": "12:00 PM – 02:00 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Unwind on white sand riverbanks beside turquoise rapids and forested peaks.",
+        "transitTip": "Accessible via short trail below Tapovan.",
+        "image": "/src/assets/images/dest_rishikesh_1798014911883.jpg"
+      },
+      {
+        "id": "ris-a6",
+        "name": "Tapovan Cafe Lane & Local Bakery",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "02:30 PM – 04:00 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "Grab millet bowls, ginger-honey tea, and wood-fired snacks before departure.",
+        "transitTip": "Near your hostel checkout drop.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  },
+  {
+    "id": "pondicherry",
+    "name": "Pondicherry",
+    "state": "Puducherry",
+    "region": "South India",
+    "tagline": "Sunlit mustard-ochre villas, bougainvillea streets, and sea-breeze promenades.",
+    "summary": "A slow coastal two-day itinerary across White Town's French colonial lanes, Rock Beach sunrises, and artisanal cafes.",
+    "image": "/src/assets/images/dest_pondicherry_1798014915314.jpg",
+    "defaultOrigin": "Chennai",
+    "bestSeason": "Oct – Mar",
+    "dailyFoodBudget": 700,
+    "budgetFoodPerDay": 420,
+    "localCommuteTwoDays": 450,
+    "transportOptions": [
+      {
+        "id": "pon-bus",
+        "mode": "Bus",
+        "provider": "TNSTC Express East Coast",
+        "route": "Round trip via ECR",
+        "duration": "3h 30m each way",
+        "roundTripCost": 680,
+        "departureNote": "Buses every 30 minutes",
+        "comfort": "Budget"
+      },
+      {
+        "id": "pon-volvo",
+        "mode": "Bus",
+        "provider": "PRTC AC Volvo",
+        "route": "Direct AC round trip",
+        "duration": "3h 15m each way",
+        "roundTripCost": 1350,
+        "departureNote": "Smooth coastal highway ride",
+        "comfort": "Standard"
+      },
+      {
+        "id": "pon-cab",
+        "mode": "Cab Share",
+        "provider": "Intercity AC Sedan Share",
+        "route": "Door-to-door ECR share",
+        "duration": "2h 50m each way",
+        "roundTripCost": 2400,
+        "departureNote": "Direct White Town drop",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "pon-h1",
+        "name": "Atelier Nomad Hostel",
+        "neighborhood": "Heritage Town",
+        "type": "Hostel",
+        "rating": 4.5,
+        "pricePerNight": 900,
+        "amenities": ["AC dorm", "Bicycle rental desk", "Wi-Fi", "Reading nook"],
+        "distanceToCenter": "0.9 km to Promenade Beach"
+      },
+      {
+        "id": "pon-h2",
+        "name": "Villa Shanti Courtyard Inn",
+        "neighborhood": "White Town",
+        "type": "Guesthouse",
+        "rating": 4.6,
+        "pricePerNight": 1850,
+        "amenities": ["Private AC room", "Balcony", "Wi-Fi", "Filtered water"],
+        "distanceToCenter": "0.4 km to Rock Beach"
+      },
+      {
+        "id": "pon-h3",
+        "name": "Rue Suffren Heritage House",
+        "neighborhood": "French Quarter",
+        "type": "Heritage Stay",
+        "rating": 4.8,
+        "pricePerNight": 3600,
+        "amenities": ["Breakfast included", "Colonial courtyard", "Plunge pool", "AC"],
+        "distanceToCenter": "0.2 km to Seafront"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "pon-a1",
+        "name": "French Quarter Walking Loop",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "09:30 AM – 11:30 AM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Cobbled streets lined with ochre villas, white shutters, and flowering porches.",
+        "transitTip": "Best explored on foot or rented bicycle.",
+        "image": "/src/assets/images/dest_pondicherry_1798014915314.jpg"
+      },
+      {
+        "id": "pon-a2",
+        "name": "Sri Aurobindo Ashram & Museum",
+        "category": "Culture",
+        "day": 1,
+        "timeSlot": "12:00 PM – 02:00 PM",
+        "duration": "2h",
+        "entryFee": 30,
+        "description": "Quiet courtyard sanctuary and compact museum showcasing Indo-French history.",
+        "transitTip": "Central White Town, 400m from the sea.",
+        "image": "/src/assets/images/place_city_palace_jaipur_1798015296812.jpg"
+      },
+      {
+        "id": "pon-a3",
+        "name": "Rock Beach (Promenade) Evening",
+        "category": "Beach",
+        "day": 1,
+        "timeSlot": "05:00 PM – 07:00 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Vehicle-free seaside boardwalk ideal for sunset breezes and local snacks.",
+        "transitTip": "Free pedestrian zone after 6 PM.",
+        "image": "/src/assets/images/dest_goa_1798014911834.jpg"
+      },
+      {
+        "id": "pon-a4",
+        "name": "Paradise Beach Ferry & Cove",
+        "category": "Beach",
+        "day": 2,
+        "timeSlot": "08:30 AM – 11:30 AM",
+        "duration": "3h",
+        "entryFee": 300,
+        "description": "Short backwater boat ride to a clean golden sand spit flanked by palms.",
+        "transitTip": "Auto to Chunnambar Boat House.",
+        "image": "/src/assets/images/place_palolem_sunset_1798015299396.jpg"
+      },
+      {
+        "id": "pon-a5",
+        "name": "Auroville Matrimandir Viewpoint",
+        "category": "Culture",
+        "day": 2,
+        "timeSlot": "01:30 PM – 03:30 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Shaded banyan path leading to the golden sphere viewing pavilion and bakery.",
+        "transitTip": "Shared cab or scooter north of town.",
+        "image": "/src/assets/images/dest_ooty_1798014913417.jpg"
+      },
+      {
+        "id": "pon-a6",
+        "name": "Mission Street Artisanal Cafes",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "04:00 PM – 05:30 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "Filter coffee, croissants, and handmade pottery shops before boarding home.",
+        "transitTip": "Near bus stand drop corridor.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  },
+  {
+    "id": "ooty",
+    "name": "Ooty",
+    "state": "Tamil Nadu",
+    "region": "South India",
+    "tagline": "Emerald tea slopes, cool misty viewpoints, and Nilgiri mountain rail charm.",
+    "summary": "A refreshing hill-station weekend packed with botanical gardens, lakeside strolls, and panoramic tea-estate drives.",
+    "image": "/src/assets/images/dest_ooty_1798014913417.jpg",
+    "defaultOrigin": "Bengaluru",
+    "bestSeason": "Oct – May",
+    "dailyFoodBudget": 700,
+    "budgetFoodPerDay": 400,
+    "localCommuteTwoDays": 550,
+    "transportOptions": [
+      {
+        "id": "oot-bus",
+        "mode": "Bus",
+        "provider": "KSRTC Deluxe Express",
+        "route": "Round trip via Mysuru",
+        "duration": "7h each way",
+        "roundTripCost": 1200,
+        "departureNote": "Overnight departure saves a hotel night",
+        "comfort": "Budget"
+      },
+      {
+        "id": "oot-volvo",
+        "mode": "Bus",
+        "provider": "Airavat AC Sleeper",
+        "route": "Direct AC round trip",
+        "duration": "6h 45m each way",
+        "roundTripCost": 2200,
+        "departureNote": "Upper/lower berths with blankets",
+        "comfort": "Standard"
+      },
+      {
+        "id": "oot-train",
+        "mode": "Train",
+        "provider": "Express Rail + Nilgiri Toy Train",
+        "route": "Via Coimbatore & Mettupalayam",
+        "duration": "8h 30m each way",
+        "roundTripCost": 2850,
+        "departureNote": "Scenic heritage mountain rail leg",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "oot-h1",
+        "name": "Cloudline Hills Hostel",
+        "neighborhood": "Charring Cross",
+        "type": "Hostel",
+        "rating": 4.4,
+        "pricePerNight": 950,
+        "amenities": ["Heated lounge", "Tea station", "Wi-Fi", "Lockers"],
+        "distanceToCenter": "1.0 km to Botanical Garden"
+      },
+      {
+        "id": "oot-h2",
+        "name": "Nilgiri Crest Cottage",
+        "neighborhood": "Elk Hill",
+        "type": "Guesthouse",
+        "rating": 4.6,
+        "pricePerNight": 1750,
+        "amenities": ["Valley view", "Hot water", "Breakfast tea", "Parking"],
+        "distanceToCenter": "1.8 km to Ooty Lake"
+      },
+      {
+        "id": "oot-h3",
+        "name": "Savoy Tea Bungalow",
+        "neighborhood": "Coonoor Road",
+        "type": "Heritage Stay",
+        "rating": 4.8,
+        "pricePerNight": 3700,
+        "amenities": ["Breakfast included", "Fireplace", "Tea garden lawn", "Wi-Fi"],
+        "distanceToCenter": "2.2 km to Town Center"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "oot-a1",
+        "name": "Government Botanical Garden",
+        "category": "Nature",
+        "day": 1,
+        "timeSlot": "09:30 AM – 11:30 AM",
+        "duration": "2h",
+        "entryFee": 50,
+        "description": "Terraced gardens, glasshouse orchids, and a 20-million-year-old fossilized tree.",
+        "transitTip": "Walkable from Charring Cross.",
+        "image": "/src/assets/images/dest_ooty_1798014913417.jpg"
+      },
+      {
+        "id": "oot-a2",
+        "name": "Ooty Lake Promenade & Boating",
+        "category": "Nature",
+        "day": 1,
+        "timeSlot": "01:30 PM – 03:30 PM",
+        "duration": "2h",
+        "entryFee": 180,
+        "description": "Eucalyptus-fringed mountain lake with cycle rentals and calm boat rides.",
+        "transitTip": "Short auto ride from market circle.",
+        "image": "/src/assets/images/place_jal_mahal_1798015300986.jpg"
+      },
+      {
+        "id": "oot-a3",
+        "name": "Doddabetta Peak Viewpoint",
+        "category": "Viewpoint",
+        "day": 1,
+        "timeSlot": "04:15 PM – 06:00 PM",
+        "duration": "1h 45m",
+        "entryFee": 20,
+        "description": "Highest point in the Nilgiris with crisp views over misty cloud ridges.",
+        "transitTip": "Shared tourist taxi from Ooty stand.",
+        "image": "/src/assets/images/dest_rishikesh_1798014911883.jpg"
+      },
+      {
+        "id": "oot-a4",
+        "name": "Tea Factory & Estate Walk",
+        "category": "Culture",
+        "day": 2,
+        "timeSlot": "09:00 AM – 11:00 AM",
+        "duration": "2h",
+        "entryFee": 40,
+        "description": "Learn orthodox Nilgiri tea processing and taste fresh hillside brews.",
+        "transitTip": "Local bus along Doddabetta road.",
+        "image": "/src/assets/images/dest_ooty_1798014913417.jpg"
+      },
+      {
+        "id": "oot-a5",
+        "name": "Pine Forest & Wenlock Downs",
+        "category": "Nature",
+        "day": 2,
+        "timeSlot": "12:00 PM – 02:00 PM",
+        "duration": "2h",
+        "entryFee": 20,
+        "description": "Towering sunlit pines and sweeping green meadows ideal for relaxed walks.",
+        "transitTip": "Along the scenic Pykara bus corridor.",
+        "image": "/src/assets/images/dest_rishikesh_1798014911883.jpg"
+      },
+      {
+        "id": "oot-a6",
+        "name": "Commercial Road Chocolates & Tea",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "03:00 PM – 04:30 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "Pick up homemade dark chocolates and fresh tea leaves before your return bus.",
+        "transitTip": "Central market street.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "region": "West India",
+    "tagline": "Quiet lake reflections, carved marble courtyards, and warm Aravalli sunsets.",
+    "summary": "A compact two-day heritage journey centered around Lake Pichola, old-city ghats, palaces, and lakeside dining.",
+    "image": "/src/assets/images/dest_udaipur_1798014912504.jpg",
+    "defaultOrigin": "Ahmedabad",
+    "bestSeason": "Oct – Mar",
+    "dailyFoodBudget": 800,
+    "budgetFoodPerDay": 480,
+    "localCommuteTwoDays": 500,
+    "transportOptions": [
+      {
+        "id": "uda-bus",
+        "mode": "Bus",
+        "provider": "GSRTC / RSRTC Express",
+        "route": "Round trip via NH-48",
+        "duration": "5h 15m each way",
+        "roundTripCost": 1250,
+        "departureNote": "Frequent day & overnight services",
+        "comfort": "Budget"
+      },
+      {
+        "id": "uda-train",
+        "mode": "Train",
+        "provider": "Asarva – Udaipur Express",
+        "route": "Round trip AC Chair / 3A",
+        "duration": "4h 50m each way",
+        "roundTripCost": 1950,
+        "departureNote": "Comfortable direct mountain-edge route",
+        "comfort": "Standard"
+      },
+      {
+        "id": "uda-flight",
+        "mode": "Flight",
+        "provider": "Domestic Economy Direct",
+        "route": "Direct round trip",
+        "duration": "55m each way",
+        "roundTripCost": 5800,
+        "departureNote": "Fastest weekend option",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "uda-h1",
+        "name": "Zostel Lakefront Old City",
+        "neighborhood": "Chandpole",
+        "type": "Hostel",
+        "rating": 4.7,
+        "pricePerNight": 950,
+        "amenities": ["Lake-view rooftop", "Wi-Fi", "AC dorm", "Cafe"],
+        "distanceToCenter": "0.5 km to Gangaur Ghat"
+      },
+      {
+        "id": "uda-h2",
+        "name": "Pichola Corner Haveli",
+        "neighborhood": "Lal Ghat",
+        "type": "Guesthouse",
+        "rating": 4.6,
+        "pricePerNight": 1950,
+        "amenities": ["Private room", "Rooftop terrace", "AC", "Wi-Fi"],
+        "distanceToCenter": "0.3 km to City Palace"
+      },
+      {
+        "id": "uda-h3",
+        "name": "Amet Courtyard Suites",
+        "neighborhood": "Ambamata",
+        "type": "Heritage Stay",
+        "rating": 4.9,
+        "pricePerNight": 4100,
+        "amenities": ["Breakfast included", "Lake view", "Courtyard pool", "Wi-Fi"],
+        "distanceToCenter": "1.1 km to Fateh Sagar"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "uda-a1",
+        "name": "City Palace Museum Complex",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "09:30 AM – 12:00 PM",
+        "duration": "2h 30m",
+        "entryFee": 300,
+        "description": "Towering Mewar royal residence filled with mirror mosaics and lake terraces.",
+        "transitTip": "Walkable from Lal Ghat and Chandpole.",
+        "image": "/src/assets/images/dest_udaipur_1798014912504.jpg"
+      },
+      {
+        "id": "uda-a2",
+        "name": "Jagdish Temple & Old Lanes",
+        "category": "Culture",
+        "day": 1,
+        "timeSlot": "12:30 PM – 02:00 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "17th-century Indo-Aryan carved temple surrounded by miniature painting studios.",
+        "transitTip": "200m north of City Palace gate.",
+        "image": "/src/assets/images/place_city_palace_jaipur_1798015296812.jpg"
+      },
+      {
+        "id": "uda-a3",
+        "name": "Ambrai & Gangaur Ghat Sunset",
+        "category": "Viewpoint",
+        "day": 1,
+        "timeSlot": "05:00 PM – 06:45 PM",
+        "duration": "1h 45m",
+        "entryFee": 10,
+        "description": "Golden reflections of Lake Palace and City Palace across calm Pichola waters.",
+        "transitTip": "Free walking loop over the footbridge.",
+        "image": "/src/assets/images/place_triveni_aarti_1798015299759.jpg"
+      },
+      {
+        "id": "uda-a4",
+        "name": "Saheliyon-ki-Bari Gardens",
+        "category": "Nature",
+        "day": 2,
+        "timeSlot": "09:00 AM – 10:30 AM",
+        "duration": "1h 30m",
+        "entryFee": 20,
+        "description": "Marble pavilions, lotus pools, and shaded fountains built for royal attendants.",
+        "transitTip": "10-minute auto ride north of old city.",
+        "image": "/src/assets/images/place_amber_fort_1798015297673.jpg"
+      },
+      {
+        "id": "uda-a5",
+        "name": "Fateh Sagar Lake Promenade",
+        "category": "Nature",
+        "day": 2,
+        "timeSlot": "11:00 AM – 01:00 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Breezy lake drive bordered by the Aravalli hills and Nehru Park views.",
+        "transitTip": "Easy walk from Saheliyon-ki-Bari.",
+        "image": "/src/assets/images/place_jal_mahal_1798015300986.jpg"
+      },
+      {
+        "id": "uda-a6",
+        "name": "Hathi Pol Craft Market",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "02:30 PM – 04:30 PM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Hand-painted leather journals, local snacks, and Mewari coffee stops.",
+        "transitTip": "Close to central bus pickup points.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  },
+  {
+    "id": "goa",
+    "name": "Goa",
+    "state": "Goa",
+    "region": "West India",
+    "tagline": "Quiet southern coves, palm-shaded cliffs, and sunlit Portuguese heritage quarters.",
+    "summary": "A balanced two-day coastal getaway featuring South Goa beaches, Fontainhas heritage lanes, and hilltop sunset forts.",
+    "image": "/src/assets/images/dest_goa_1798014911834.jpg",
+    "defaultOrigin": "Mumbai",
+    "bestSeason": "Nov – Feb",
+    "dailyFoodBudget": 900,
+    "budgetFoodPerDay": 550,
+    "localCommuteTwoDays": 750,
+    "transportOptions": [
+      {
+        "id": "goa-train",
+        "mode": "Train",
+        "provider": "Konkan Kanya Sleeper / 3E",
+        "route": "Round trip via Konkan Railway",
+        "duration": "9h 30m each way",
+        "roundTripCost": 1850,
+        "departureNote": "Overnight scenic Konkan route",
+        "comfort": "Budget"
+      },
+      {
+        "id": "goa-bus",
+        "mode": "Bus",
+        "provider": "AC Sleeper Coastal Coach",
+        "route": "Round trip via NH-66",
+        "duration": "11h each way",
+        "roundTripCost": 2800,
+        "departureNote": "Direct Panaji & Margao stops",
+        "comfort": "Standard"
+      },
+      {
+        "id": "goa-flight",
+        "mode": "Flight",
+        "provider": "Direct Economy Flight",
+        "route": "BOM – GOX round trip",
+        "duration": "1h 15m each way",
+        "roundTripCost": 6200,
+        "departureNote": "Fastest way to maximize beach time",
+        "comfort": "Comfort"
+      }
+    ],
+    "hotelOptions": [
+      {
+        "id": "goa-h1",
+        "name": "Palolem Breeze Hostel",
+        "neighborhood": "South Goa",
+        "type": "Hostel",
+        "rating": 4.5,
+        "pricePerNight": 1150,
+        "amenities": ["AC dorm", "Garden hammock", "Wi-Fi", "Scooter help"],
+        "distanceToCenter": "0.4 km to Palolem Bay"
+      },
+      {
+        "id": "goa-h2",
+        "name": "Casa Fontainhas Guesthouse",
+        "neighborhood": "Panaji Latin Quarter",
+        "type": "Guesthouse",
+        "rating": 4.6,
+        "pricePerNight": 2250,
+        "amenities": ["Private AC room", "Balcony", "Wi-Fi", "Coffee bar"],
+        "distanceToCenter": "0.6 km to Mandovi Promenade"
+      },
+      {
+        "id": "goa-h3",
+        "name": "Agonda Cliff Boutique Inn",
+        "neighborhood": "Agonda Beach",
+        "type": "Boutique Hotel",
+        "rating": 4.8,
+        "pricePerNight": 4400,
+        "amenities": ["Breakfast included", "Sea-view deck", "AC suite", "Wi-Fi"],
+        "distanceToCenter": "0.1 km to Beachfront"
+      }
+    ],
+    "attractions": [
+      {
+        "id": "goa-a1",
+        "name": "Fontainhas Latin Quarter Walk",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "09:30 AM – 11:30 AM",
+        "duration": "2h",
+        "entryFee": 0,
+        "description": "Pastel Portuguese-era houses, tiled balconies, and quiet neighborhood bakeries.",
+        "transitTip": "Walkable from Panaji bus stand.",
+        "image": "/src/assets/images/dest_pondicherry_1798014915314.jpg"
+      },
+      {
+        "id": "goa-a2",
+        "name": "Basilica of Bom Jesus",
+        "category": "Heritage",
+        "day": 1,
+        "timeSlot": "12:15 PM – 01:45 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "UNESCO Baroque church complex set amid shady Old Goa lawns.",
+        "transitTip": "Local shuttle bus every 20 minutes.",
+        "image": "/src/assets/images/dest_jaipur_1798014913393.jpg"
+      },
+      {
+        "id": "goa-a3",
+        "name": "Cabo de Rama Cliff & Bay",
+        "category": "Viewpoint",
+        "day": 1,
+        "timeSlot": "04:15 PM – 06:30 PM",
+        "duration": "2h 15m",
+        "entryFee": 0,
+        "description": "Laterite cliffside fort ruins overlooking an uncrowded turquoise cove.",
+        "transitTip": "Shared cab or scooter down South Goa coast.",
+        "image": "/src/assets/images/dest_goa_1798014911834.jpg"
+      },
+      {
+        "id": "goa-a4",
+        "name": "Palolem & Butterfly Beach Morning",
+        "category": "Beach",
+        "day": 2,
+        "timeSlot": "08:00 AM – 11:30 AM",
+        "duration": "3h 30m",
+        "entryFee": 0,
+        "description": "Calm crescent bay framed by coconut groves and gentle morning swells.",
+        "transitTip": "Public beach access at zero entry cost.",
+        "image": "/src/assets/images/place_palolem_sunset_1798015299396.jpg"
+      },
+      {
+        "id": "goa-a5",
+        "name": "Goa Chitra Heritage Museum",
+        "category": "Culture",
+        "day": 2,
+        "timeSlot": "01:30 PM – 03:00 PM",
+        "duration": "1h 30m",
+        "entryFee": 300,
+        "description": "Thoughtful ethnographic collection celebrating coastal farming and craft traditions.",
+        "transitTip": "Near Margao station for return transit.",
+        "image": "/src/assets/images/place_city_palace_jaipur_1798015296812.jpg"
+      },
+      {
+        "id": "goa-a6",
+        "name": "Margao Municipal Market & Bakeries",
+        "category": "Food Street",
+        "day": 2,
+        "timeSlot": "03:30 PM – 05:00 PM",
+        "duration": "1h 30m",
+        "entryFee": 0,
+        "description": "Grab bebinca, Goan poi sandwiches, and cashews before boarding the train.",
+        "transitTip": "10-minute ride to Madgaon Junction.",
+        "image": "/src/assets/images/place_bapu_bazaar_1798015298023.jpg"
+      }
+    ]
+  }
+]
